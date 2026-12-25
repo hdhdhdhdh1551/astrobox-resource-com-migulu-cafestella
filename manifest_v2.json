@@ -34,10 +34,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -45,10 +49,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -56,10 +64,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -67,10 +79,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -78,10 +94,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -89,10 +109,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -100,10 +124,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -111,10 +139,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -122,10 +154,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
@@ -133,10 +169,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.2.8",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.8_code39.rpk",
-   "versionCode": 39,
+   "version": "1.2.9",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
+   "versionCode": 40,
    "updatelogs": [
+    {
+     "version": "1.2.9",
+     "content": "修复新装/未存设置时剧情文字不显示的问题"
+    },
     {
      "version": "1.2.8",
      "content": "轻入口减负，导入器自动跳转恢复，全表型一包"
