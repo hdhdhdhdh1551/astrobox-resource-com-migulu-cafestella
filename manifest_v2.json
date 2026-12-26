@@ -34,10 +34,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -49,10 +53,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -64,10 +72,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -79,10 +91,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -94,10 +110,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -109,10 +129,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -124,10 +148,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -139,10 +167,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -154,10 +186,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -169,10 +205,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.2.9",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.9_code40.rpk",
-   "versionCode": 40,
+   "version": "1.2.10",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.10_code41.rpk",
+   "versionCode": 41,
    "updatelogs": [
+    {
+     "version": "1.2.10",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.2.9",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
