@@ -34,10 +34,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -57,10 +61,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -80,10 +88,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -103,10 +115,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -126,10 +142,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -149,10 +169,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -172,10 +196,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -195,10 +223,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -218,10 +250,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -241,10 +277,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.2.11",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.11_code42.rpk",
-   "versionCode": 42,
+   "version": "1.2.12",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
+   "versionCode": 43,
    "updatelogs": [
+    {
+     "version": "1.2.12",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.2.11",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
