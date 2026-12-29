@@ -34,10 +34,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -61,10 +65,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -88,10 +96,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -115,10 +127,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -142,10 +158,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -169,10 +189,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -196,10 +220,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -223,10 +251,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -250,10 +282,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
@@ -277,10 +313,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.2.12",
-   "file_name": "downloads/com.migulu.cafestella.release.1.2.12_code43.rpk",
-   "versionCode": 43,
+   "version": "1.2.14",
+   "file_name": "downloads/com.migulu.cafestella.release.1.2.14_code45.rpk",
+   "versionCode": 45,
    "updatelogs": [
+    {
+     "version": "1.2.14",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.2.12",
      "content": "修复上一版更新后无法打开的问题"
